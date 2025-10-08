@@ -1,0 +1,68 @@
+body {
+    background-color: rgb(241, 250, 255);
+}
+.container
+{
+    font-family: verdana;
+}
+.theme-label
+{
+    font-size: 30px;
+    float: right;
+    cursor: pointer;
+}
+h1 {
+    color: rgb(62, 62, 255);
+    border-bottom: 3px solid rgb(62, 62, 255);
+    padding-bottom: 20px;
+}
+th
+{
+    background-color: rgb(62, 62, 255);
+    color: white;
+    text-align: left;
+}
+table
+{
+    border-collapse: collapse;
+}
+td, th {
+    border: 2px solid rgb(228, 228, 228);   
+    padding: 15px 100px;  
+    text-align: left;   
+    padding-left: 15px;   
+}
+ul:nth-of-type(2) {
+    list-style-type: none;
+}
+ul:nth-of-type(2) li::before {
+    content: "\2713";       
+    margin-right: 8px; 
+}
+tr:not(:first-child):hover {
+  background-color: rgb(231, 231, 231);
+  cursor: pointer; 
+}
+
+
+body:has(#theme-switcher:checked) {
+  background-color: #1d1d1d;
+  color: #e0e0e0;
+}
+body:has(#theme-switcher:checked) h1 
+{
+    color: rgb(118, 221, 255);
+    border-bottom: 3px solid rgb(118, 221, 255);
+}
+body:has(#theme-switcher:checked) th {
+    background-color: rgb(118, 221, 255);
+  border-color: #393939;
+}
+body:has(#theme-switcher:checked) td
+{
+    border-color: #393939;
+}
+body:has(#theme-switcher:checked) tr:not(:first-child):hover
+{
+    background-color: rgb(71, 71, 71);
+}

@@ -1,0 +1,33 @@
+ul li:nth-child(3) a
+{
+    color: #4CAF50;
+}
+ul li:nth-child(4) a
+{
+    color: #4CAF50;
+}
+ul li:nth-child(5) a
+{
+    color: #4CAF50;
+}
+ul li:nth-child(5) a::after {
+    content: "\21F1";
+    margin-left: 6px;
+    font-size: 0.9em;
+    vertical-align: middle;
+    opacity: 0.7;
+    text-decoration: none;
+    display: inline-block;
+}
+ul li:nth-child(6) a
+{
+    color: #666;
+}
+ul li:nth-child(7) a
+{
+    color: #666;
+}
+ul li:nth-child(8) a
+{
+    color: #666;
+}
